@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f7">
+  <meta name="description" content="A little scrapbook made from favorite moments, notes, and memories.">
+  <title>For You, My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sparkle-field" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Back to the top"><span class="brand-heart">♥</span><span id="brand-name">For My Beautiful Girl</span></a>
+    <nav class="top-actions" aria-label="Site actions">
+      <button class="icon-button" id="heart-toggle" type="button" aria-label="Pause floating hearts" title="Pause floating hearts">✧</button>
+      <button class="button button-primary" id="upload-top" type="button"><span aria-hidden="true">＋</span> Upload Photo</button>
+      <button class="icon-button" id="customize-open" type="button" aria-label="Customize dedication" title="Customize dedication">⚙</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero panel" aria-labelledby="hero-title">
+      <span class="hero-sparkle sparkle-one" aria-hidden="true">✦</span>
+      <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+      <div class="eyebrow"><span>♥</span> Made with all my heart for <strong id="eyebrow-name">My Beautiful Girl</strong><i></i><span id="memory-count">6 Captured Memories</span></div>
+      <p class="overline">A little corner of the internet, just for you</p>
+      <h1 id="hero-title">Every Moment With You<br>Is My Favorite Memory</h1>
+      <p class="hero-quote">“You are the peace I never knew I was searching for.”</p>
+      <blockquote class="letter-note">Every day with you feels like peace after a long storm. You are my safe place, my biggest smile, and my absolute favorite person in this entire universe.</blockquote>
+      <p class="signature">— With all my love</p>
+      <div class="hero-actions">
+        <button class="button button-primary" id="upload-hero" type="button">Upload your photos</button>
+        <button class="button button-soft" id="slideshow-open" type="button">Watch slideshow</button>
+        <button class="button button-soft" id="burst-button" type="button">♥ &nbsp; Click for a burst of love!</button>
+      </div>
+    </section>
+
+    <section class="section timer-section" aria-labelledby="timer-title">
+      <p class="section-kicker">Cherishing every single second</p>
+      <h2 id="timer-title">Time Spent Loving <span class="person-name">My Beautiful Girl</span></h2>
+      <p class="muted">The day my whole world changed for the better</p>
+      <div class="timer" id="timer" aria-live="polite">
+        <div><strong id="days">—</strong><span>days</span></div><b>:</b>
+        <div><strong id="hours">—</strong><span>hours</span></div><b>:</b>
+        <div><strong id="minutes">—</strong><span>minutes</span></div><b>:</b>
+        <div><strong id="seconds">—</strong><span>seconds</span></div>
+      </div>
+      <button class="text-button" id="anniversary-open" type="button">Set anniversary date</button>
+    </section>
+
+    <section class="section gallery-section" id="memories" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">Our photo scrapbook</p><h2 id="gallery-title">Memories of <span class="person-name">My Beautiful Girl</span></h2><p class="muted">Every picture holds a feeling that never fades.</p></div>
+        <div class="view-switch" role="group" aria-label="Photo layout"><button class="selected" data-view="polaroid" type="button">Polaroid</button><button data-view="grid" type="button">Grid</button></div>
+      </div>
+      <div class="gallery-tools">
+        <div class="filters" role="group" aria-label="Filter photos">
+          <button class="filter-chip active" data-filter="all" type="button">All Photos</button>
+          <button class="filter-chip" data-filter="favorite" type="button">Favorites ♥</button>
+          <button class="filter-chip" data-filter="dates" type="button">Our Dates</button>
+          <button class="filter-chip" data-filter="adventures" type="button">Adventures</button>
+          <button class="filter-chip" data-filter="sweet" type="button">Sweet Moments</button>
+          <button class="filter-chip" data-filter="candid" type="button">Silly &amp; Candid</button>
+        </div>
+        <button class="button button-outline" id="add-memory" type="button">＋ Add memory</button>
+      </div>
+      <div class="photo-grid polaroid-view" id="photo-grid" aria-live="polite"></div>
+      <button class="add-card" id="add-card" type="button"><span>＋</span><strong>Add more photos</strong><small>Click to upload another unforgettable memory</small></button>
+    </section>
+
+    <section class="section letters-section" aria-labelledby="letters-title">
+      <p class="section-kicker">Sealed letters for you</p>
+      <h2 id="letters-title">“Open When...” Letters</h2>
+      <p class="muted">For <span class="person-name">My Beautiful Girl</span>, anytime you need a reminder of how cherished you are.</p>
+      <div class="letter-grid" id="letter-grid"></div>
+    </section>
+
+    <section class="section reasons-section" aria-labelledby="reasons-title">
+      <p class="section-kicker">Personal love notes</p>
+      <h2 id="reasons-title">Why You Are My Favorite Therapy</h2>
+      <p class="muted">Tap a card to reveal a quiet truth about why my heart chose you.</p>
+      <button class="text-button" id="reveal-all" type="button">Reveal all reasons</button>
+      <div class="reason-grid" id="reason-grid"></div>
+    </section>
+
+    <section class="section journey-section" aria-labelledby="journey-title">
+      <p class="section-kicker">Our journey through time</p>
+      <h2 id="journey-title">Chapters of Us</h2>
+      <p class="muted">The little milestones that make our story ours.</p>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot">01</span><p class="section-kicker">The very beginning</p><h3>First Date &amp; That First Spark</h3><p>We met for a quick coffee that turned into hours of talking. Neither of us wanted to leave.</p><span class="memory-tag">Butterflies that never went away</span></article>
+        <article class="timeline-item"><span class="timeline-dot">02</span><p class="section-kicker">The defining moment</p><h3>Our First Road Trip Together</h3><p>Singing off-key to every song, getting lost, and realizing there is no one else I would rather be lost with.</p><span class="memory-tag">Windows down, hands entwined</span></article>
+        <article class="timeline-item"><span class="timeline-dot">03</span><p class="section-kicker">Our song discovered</p><h3>A song that felt like us</h3><p>That late-night drive when a song came on and somehow said everything for us.</p><span class="memory-tag">Our little anthem</span></article>
+        <article class="timeline-item"><span class="timeline-dot">04</span><p class="section-kicker">Today &amp; beyond</p><h3>Building Our Little Universe</h3><p>Every shared laugh, inside joke, and quiet embrace adds another brick to our story.</p><span class="memory-tag">Forever just getting started</span></article>
+      </div>
+    </section>
+
+    <footer class="footer"><span class="footer-heart">♥</span><p>For <span class="person-name">My Beautiful Girl</span>, now &amp; always</p><small>A little sanctuary built just for our memories.</small><span class="signature">With all my love</span></footer>
+  </main>
+
+  <aside class="music-player" aria-label="Optional music player">
+    <iframe
+      title="Spotify Embed: Therapy"
+      src="https://open.spotify.com/embed/track/0XABI8auwTM81wyVovqNBK?utm_source=oembed"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </aside>
+
+  <input id="photo-file" type="file" accept="image/*" multiple hidden>
+
+  <dialog id="customize-dialog" class="modal">
+    <form method="dialog" id="customize-form">
+      <button class="modal-close" value="cancel" aria-label="Close">×</button>
+      <p class="section-kicker">Make it yours</p><h2>Customize your dedication</h2>
+      <label>Your special person's name<input name="name" id="name-input" maxlength="40" placeholder="My Beautiful Girl"></label>
+      <label>Anniversary date<input name="date" id="date-input" type="date"></label>
+      <label>A note for the page<textarea name="note" id="note-input" rows="3" maxlength="180" placeholder="Every day with you feels like... "></textarea></label>
+      <div class="modal-actions"><button class="button button-soft" value="cancel" type="button" data-close>Cancel</button><button class="button button-primary" id="save-customization" value="save" type="submit">Save changes</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="story-dialog" class="modal story-modal"><button class="modal-close" data-close aria-label="Close">×</button><div id="story-content"></div></dialog>
+
+  <dialog id="slideshow-dialog" class="modal slideshow-modal"><button class="modal-close" data-close aria-label="Close slideshow">×</button><button class="slide-arrow" id="slide-prev" aria-label="Previous photo">‹</button><img id="slide-image" alt=""><button class="slide-arrow" id="slide-next" aria-label="Next photo">›</button><p id="slide-caption"></p></dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
