@@ -190,14 +190,15 @@ $("#customize-form").addEventListener("submit", event => {
 
 function applySettings(settings) {
   const name = settings.name || "My Beautiful Girl";
+  const date = settings.date || "2025-12-05";
   $("#brand-name").textContent = `For ${name}`;
   $("#eyebrow-name").textContent = name;
   $$(".person-name").forEach(element => element.textContent = name);
   if (settings.note) $(".letter-note").textContent = settings.note;
   $("#name-input").value = name;
-  $("#date-input").value = settings.date || "";
+  $("#date-input").value = date;
   $("#note-input").value = settings.note || "";
-  updateTimer(settings.date);
+  updateTimer(date);
 }
 
 let anniversaryDate = "";
